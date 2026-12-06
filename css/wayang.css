@@ -1,0 +1,1131 @@
+.wayang-document,
+.wayang-page {
+  padding-top: 0;
+  margin-top: 0;
+}
+
+.wayang-page {
+  color: var(--text-primary, #1e293b);
+}
+
+.wayang-hero {
+  position: relative;
+  display: flex;
+  min-height: 100vh;
+  margin-top: 0;
+  align-items: flex-end;
+  
+  overflow: hidden;
+  color: #fff;
+  background-image:
+    linear-gradient(90deg, rgba(9, 13, 18, .78), rgba(9, 13, 18, .16) 18%),
+    linear-gradient(0deg, rgba(9, 13, 18, .62), transparent 16%),
+    url('../img/Wayang.png');
+  background-size: cover;
+  background-position: center;
+}
+
+.wayang-hero-content {
+  width: min(760px, 100%);
+  padding-top: 110px;
+}
+
+.wayang-eyebrow {
+  margin: 0 0 12px;
+  color: #d9bb83;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.wayang-hero h1 {
+  margin: 0;
+  font-family: playfair, Georgia, serif;
+  font-size: clamp(3.2rem, 10vw, 7.5rem);
+  line-height: .98;
+  letter-spacing: -.045em;
+  text-shadow: 0 8px 36px rgba(0, 0, 0, .4);
+}
+
+.wayang-hero-lead {
+  max-width: 570px;
+  margin: 22px 0 28px;
+  color: rgba(255, 255, 255, .86);
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
+  line-height: 1.65;
+}
+
+.wayang-hero-link {
+  display: inline-flex;
+  gap: 16px;
+  align-items: center;
+  padding: 12px 18px;
+  border: 1px solid rgba(255, 255, 255, .48);
+  border-radius: 999px;
+  color: #fff;
+  text-decoration: none;
+  transition: background .2s ease, transform .2s ease;
+}
+
+.wayang-hero-link:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, .14);
+}
+
+.wayang-hero-caption {
+  position: absolute;
+  right: clamp(20px, 4vw, 56px);
+  bottom: 28px;
+  color: rgba(255, 255, 255, .7);
+  font-size: .78rem;
+  letter-spacing: .08em;
+}
+
+.wayang-content {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 72px 0;
+}
+
+.wayang-intro,
+.wayang-story,
+.wayang-role-card,
+.wayang-character-card {
+  border: 1px solid rgba(120, 104, 76, .16);
+}
+
+.wayang-intro {
+  max-width: 850px;
+  margin: 0 auto 84px;
+  padding: clamp(26px, 5vw, 52px);
+}
+
+.wayang-intro h2,
+.wayang-story h2,
+.wayang-section-heading h2,
+.wayang-closing h2 {
+  margin: 0 0 18px;
+  font-family: playfair, Georgia, serif;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  line-height: 1.15;
+}
+
+.wayang-intro > p:last-child,
+.wayang-story > p,
+.wayang-section-heading > p:last-child,
+.wayang-role-card p,
+.wayang-character-card p {
+  color: var(--text-secondary, #64748b);
+  line-height: 1.8;
+}
+
+.wayang-parts,
+.wayang-characters {
+  margin: 0 auto 84px;
+}
+
+.wayang-section-heading {
+  max-width: 720px;
+  margin-bottom: 26px;
+}
+
+.wayang-role-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.wayang-role-card {
+  padding: 26px;
+}
+
+.wayang-role-number {
+  display: inline-block;
+  margin-bottom: 22px;
+  color: #a1814e;
+  font-size: .82rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+.wayang-role-card h3,
+.wayang-character-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.25rem;
+}
+
+.wayang-role-card p,
+.wayang-character-card p {
+  margin-bottom: 0;
+}
+
+.wayang-story {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 32px;
+  align-items: center;
+  margin-bottom: 84px;
+  padding: clamp(26px, 5vw, 50px);
+  background: linear-gradient(130deg, rgba(241, 231, 211, .62), rgba(255, 255, 255, .48));
+}
+
+.wayang-character-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.wayang-character-card {
+  overflow: hidden;
+}
+
+.wayang-character-photo {
+  display: grid;
+  min-height: 260px;
+  place-items: center;
+  background: linear-gradient(145deg, rgba(205, 191, 163, .5), rgba(86, 72, 57, .22));
+  color: #645742;
+  font-size: .9rem;
+}
+
+.wayang-character-card > div:last-child {
+  padding: 22px;
+}
+
+.wayang-closing {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: clamp(28px, 6vw, 64px) 0 20px;
+  text-align: center;
+}
+
+body.darkmode .wayang-story {
+  background: linear-gradient(130deg, rgba(78, 63, 45, .52), rgba(30, 34, 39, .72));
+}
+
+body.darkmode .wayang-character-photo {
+  background: linear-gradient(145deg, rgba(90, 78, 61, .65), rgba(34, 38, 43, .85));
+  color: #e3d9c8;
+}
+
+@media (max-width: 760px) {
+  .wayang-hero {
+    min-height: 100svh;
+    padding: 32px 24px 84px;
+    background-position: 58% center;
+  }
+
+  .wayang-role-grid,
+  .wayang-character-grid,
+  .wayang-story {
+    grid-template-columns: 1fr;
+  }
+
+  .wayang-content {
+    width: min(100% - 28px, 560px);
+    padding: 48px 0;
+  }
+
+  .wayang-intro,
+  .wayang-parts,
+  .wayang-story,
+  .wayang-characters {
+    margin-bottom: 54px;
+  }
+
+  .wayang-character-photo {
+    min-height: 220px;
+  }
+}
+
+/* ===== Materi tambahan ===== */
+.wayang-history,
+.wayang-types {
+  margin: 0 auto 84px;
+}
+
+.wayang-timeline {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.wayang-timeline li {
+  padding: 24px;
+  border: 1px solid rgba(120, 104, 76, .16);
+}
+
+.wayang-timeline h3 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+
+.wayang-timeline p {
+  margin: 0;
+  color: var(--text-secondary, #64748b);
+  line-height: 1.7;
+  font-size: .95rem;
+}
+
+.wayang-time-label {
+  display: inline-block;
+  margin-bottom: 14px;
+  color: #a1814e;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.wayang-flow {
+  margin-bottom: 84px;
+  padding: clamp(26px, 5vw, 50px);
+  border: 1px solid rgba(120, 104, 76, .16);
+}
+
+.wayang-flow .wayang-section-heading h2 {
+  margin: 0 0 18px;
+  font-family: playfair, Georgia, serif;
+  font-size: clamp(1.6rem, 3.4vw, 2.5rem);
+  line-height: 1.15;
+}
+
+
+/* ===== Tokoh: foto kiri/kanan selang-seling ===== */
+.wayang-character-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.wayang-char-row {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  overflow: hidden;
+  border: 1px solid rgba(120, 104, 76, .16);
+}
+
+.wayang-char-row.is-reverse {
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+}
+
+.wayang-char-row.is-reverse .wayang-character-photo {
+  order: 2;
+}
+
+.wayang-char-row.is-reverse .wayang-char-text {
+  order: 1;
+}
+
+.wayang-char-row .wayang-character-photo {
+  min-height: 340px;
+}
+
+.wayang-character-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wayang-character-photo {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.wayang-character-photo .wayang-photo {
+  flex: 1;
+  min-height: 0;
+}
+
+.wayang-character-photo .gareng-photo-fit {
+  object-fit: contain;
+  object-position: center;
+}
+
+.wayang-photo-source {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 9px 12px;
+  background: rgba(12, 16, 20, 0);
+  color: rgba(255, 255, 255, .92);
+  backdrop-filter: blur(6px);
+  font-size: .78rem;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.wayang-hero-caption {
+  position: absolute;
+  right: 20px;
+  bottom: 16px;
+  padding: 7px 12px;
+  border: 1px solid rgba(255, 255, 255, .22);
+  border-radius: 999px;
+  background: rgba(12, 16, 20, .5);
+  color: rgba(255, 255, 255, .88);
+  backdrop-filter: blur(6px);
+  font-size: .78rem;
+}
+
+body.darkmode .wayang-photo-source {
+  background: rgba(8, 11, 15, 0);
+}
+
+.wayang-char-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(22px, 4vw, 44px);
+}
+
+.wayang-char-tag {
+  align-self: flex-start;
+  margin-bottom: 12px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(161, 129, 78, .16);
+  color: #8a6c3a;
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.wayang-char-text h3 {
+  margin: 0;
+  font-family: playfair, Georgia, serif;
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+}
+
+.wayang-char-sub {
+  margin: 4px 0 14px;
+  color: #a1814e;
+  font-weight: 600;
+}
+
+.wayang-char-text p {
+  color: var(--text-secondary, #64748b);
+  line-height: 1.8;
+}
+
+.wayang-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.wayang-chips li {
+  padding: 5px 12px;
+  border: 1px solid rgba(120, 104, 76, .3);
+  border-radius: 999px;
+  font-size: .82rem;
+}
+
+body.darkmode .wayang-char-tag {
+  background: rgba(217, 187, 131, .16);
+  color: #d9bb83;
+}
+
+body.darkmode.wayang-page {
+  background-color: #0a0c10;
+  color: #f1f5f9;
+  --glass-bg: rgba(20, 25, 33, .88);
+  --glass-border: rgba(226, 232, 240, .12);
+  --glass-shadow: 0 12px 32px -12px rgba(0, 0, 0, .58);
+  --text-primary: #f1f5f9;
+  --text-secondary: #b6c0ce;
+}
+
+body.darkmode .wayang-intro,
+body.darkmode .wayang-role-card:not(.wayang-photo-card),
+body.darkmode .wayang-character-card,
+body.darkmode .wayang-flow,
+body.darkmode .wayang-char-row,
+body.darkmode .wayang-timeline li {
+  border-color: rgba(226, 232, 240, .12);
+}
+
+body.darkmode .wayang-role-number,
+body.darkmode .wayang-time-label,
+body.darkmode .wayang-char-sub {
+  color: #e2c58e;
+}
+
+body.darkmode .wayang-chips li {
+  border-color: rgba(217, 187, 131, .35);
+}
+
+/* ===== Runtuyan + klip ===== */
+.wayang-steps {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(36px, 6vw, 64px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.wayang-step {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
+  gap: clamp(22px, 4vw, 48px);
+  align-items: center;
+}
+
+.wayang-step.is-reverse .wayang-step-text { order: 2; }
+.wayang-step.is-reverse .wayang-clip { order: 1; }
+
+.wayang-step-no {
+  display: grid;
+  width: 46px;
+  height: 46px;
+  margin-bottom: 14px;
+  place-items: center;
+  border-radius: 50%;
+  background: #a1814e;
+  color: #fff;
+  font-weight: 700;
+}
+
+.wayang-step h3 {
+  margin: 0 0 8px;
+  font-family: playfair, Georgia, serif;
+  font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+}
+
+.wayang-step-text p {
+  margin: 0;
+  color: var(--text-secondary, #64748b);
+  line-height: 1.8;
+}
+
+.wayang-clip {
+  margin: 0;
+}
+
+.wayang-clip-frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 1px solid rgba(120, 104, 76, .25);
+  border-radius: 14px;
+  background: linear-gradient(145deg, #3a2f22, #14171b);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, .25);
+}
+
+.wayang-clip-frame video,
+.wayang-clip-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  object-fit: cover;
+  background: transparent;
+}
+
+.wayang-clip-placeholder {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  gap: 6px;
+  color: #e3d9c8;
+  font-weight: 600;
+  text-align: center;
+}
+
+.wayang-clip-placeholder small {
+  font-weight: 400;
+  opacity: .65;
+}
+
+.wayang-clip figcaption {
+  margin-top: 10px;
+  color: var(--text-secondary, #64748b);
+  font-size: .85rem;
+  text-align: center;
+}
+
+/* ===== Unsur: kartu berfoto + shade hitam ===== */
+.wayang-role-card.wayang-photo-card {
+  --bg-img: none;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 340px;
+  padding: 28px 26px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, .12);
+  border-radius: 12px;
+  color: #fff;
+  background-color: #1b1f24;
+  background-image:
+    linear-gradient(0deg, rgba(0, 0, 0, .92) 0%, rgba(0, 0, 0, .72) 45%, rgba(0, 0, 0, .35) 100%),
+    var(--bg-img),
+    url('../img/Wayang.png');
+  background-size: cover;
+  background-position: center, var(--bg-position, center), center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, .13);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.wayang-role-card.wayang-photo-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, .3);
+}
+
+.wayang-role-card.wayang-photo-card .wayang-role-number {
+  margin-bottom: auto;
+  color: #d9bb83;
+}
+
+.wayang-role-card.wayang-photo-card h3 {
+  margin-top: 90px;
+  color: #fff;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, .6);
+}
+
+.wayang-role-card.wayang-photo-card p {
+  color: rgba(255, 255, 255, .9);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, .6);
+}
+
+@media (max-width: 1000px) {
+  .wayang-timeline {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .wayang-timeline,
+  .wayang-step,
+  .wayang-char-row,
+  .wayang-char-row.is-reverse {
+    grid-template-columns: 1fr;
+  }
+
+  .wayang-step.is-reverse .wayang-step-text,
+  .wayang-step.is-reverse .wayang-clip,
+  .wayang-char-row.is-reverse .wayang-character-photo,
+  .wayang-char-row.is-reverse .wayang-char-text {
+    order: 0;
+  }
+
+  .wayang-role-card.wayang-photo-card {
+    min-height: 300px;
+  }
+
+  .wayang-char-row .wayang-character-photo {
+    min-height: 240px;
+  }
+
+  .wayang-history,
+  .wayang-types,
+  .wayang-flow {
+    margin-bottom: 54px;
+  }
+}
+
+.wayang-photo-filename {
+  display: none;
+  padding: 6px 12px;
+  border: 1px dashed currentColor;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .38);
+  font-size: .82rem;
+}
+
+body.darkmode .wayang-photo-filename {
+  background: rgba(15, 20, 26, .5);
+}
+
+.wayang-asep-row {
+  display: grid;
+  grid-template-columns: minmax(220px, 4fr) minmax(0, 6fr);
+  gap: clamp(22px, 4vw, 42px);
+  align-items: center;
+  margin-top: 32px;
+}
+
+.wayang-asep-row .wayang-figure {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  border-radius: 16px;
+  object-fit: cover;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, .2);
+}
+
+.wayang-giriharja-photo {
+  position: relative;
+  display: grid;
+  min-height: 280px;
+  aspect-ratio: 3 / 4 ;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 16px;
+  background: linear-gradient(145deg, rgba(205, 191, 163, .5), rgba(86, 72, 57, .32));
+  color: #fff;
+}
+
+.wayang-giriharja-photo > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wayang-giriharja-fallback {
+  position: absolute;
+  inset: 0;
+  display: none;
+  place-items: center;
+  color: inherit;
+}
+
+.wayang-giriharja-photo .wayang-photo-source {
+  z-index: 1;
+}
+
+.wayang-asep-copy h3 {
+  margin: 0 0 14px;
+  font-family: playfair, Georgia, serif;
+  font-size: clamp(1.35rem, 3vw, 2rem);
+  line-height: 1.2;
+}
+
+.wayang-asep-copy p {
+  margin: 0;
+  color: var(--text-secondary, #64748b);
+  line-height: 1.8;
+}
+
+@media (max-width: 700px) {
+  .wayang-asep-row {
+    grid-template-columns: 1fr;
+  }
+
+  .wayang-asep-row .wayang-figure {
+    width: min(100%, 340px);
+  }
+
+  .wayang-giriharja-photo {
+    width: min(100%, 420px);
+  }
+}
+
+/* ===== Lalakon Cepot Jadi Raja ===== */
+.wayang-story {
+  display: block;
+  padding: clamp(24px, 5vw, 52px);
+}
+
+.wayang-header {
+  max-width: 760px;
+  margin: 0 auto 32px;
+  text-align: center;
+}
+
+.wayang-header h2 {
+  margin-bottom: 12px;
+}
+
+.wayang-subtitle {
+  margin: 0;
+  color: var(--text-secondary, #64748b);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.lalakon-stages {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.lalakon-stage {
+  padding: 22px;
+  border: 1px solid rgba(120, 104, 76, .18);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, .48);
+}
+
+.lalakon-stage h3 {
+  margin: 0 0 12px;
+  color: #8a6c3a;
+  font-size: 1.08rem;
+  line-height: 1.45;
+}
+
+.lalakon-stage p {
+  margin: 0;
+  color: var(--text-secondary, #64748b);
+  line-height: 1.78;
+}
+
+.wayang-conclusion {
+  margin-top: 20px;
+  padding: 24px clamp(20px, 4vw, 34px);
+  border-left: 4px solid #a1814e;
+  border-radius: 14px;
+  background: rgba(161, 129, 78, .1);
+}
+
+.wayang-conclusion h3 {
+  margin: 0 0 14px;
+  font-family: playfair, Georgia, serif;
+  font-size: 1.35rem;
+}
+
+.wayang-conclusion ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px 24px;
+  margin: 0;
+  padding-left: 20px;
+}
+
+.wayang-conclusion li {
+  padding-left: 2px;
+  color: var(--text-secondary, #64748b);
+  line-height: 1.7;
+}
+
+.wayang-conclusion strong {
+  color: var(--text-primary, #1e293b);
+}
+
+body.darkmode .lalakon-stage {
+  border-color: rgba(226, 232, 240, .12);
+  background: rgba(8, 12, 18, .42);
+}
+
+body.darkmode .lalakon-stage h3 {
+  color: #e2c58e;
+}
+
+body.darkmode .wayang-conclusion {
+  background: rgba(217, 187, 131, .09);
+}
+
+@media (max-width: 850px) {
+  .lalakon-stages,
+  .wayang-conclusion ul {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== Video praktik jeung naskah di tungtung halaman ===== */
+.wayang-practice-video {
+  width: min(920px, 100%);
+  margin: 0 auto 36px;
+  padding: clamp(18px, 3vw, 32px);
+}
+
+.wayang-practice-video h2 {
+  margin: 0 0 16px;
+  font-family: playfair, Georgia, serif;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.wayang-practice-frame {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border: 1px solid rgba(255, 255, 255, .16);
+  border-radius: 16px;
+  background: #080a0d;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, .2);
+}
+
+.wayang-practice-frame iframe {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.wayang-flow {
+  margin-top: 0;
+  padding: clamp(22px, 4vw, 42px);
+}
+
+.wayang-naskah {
+  margin: 28px auto 72px;
+  padding: clamp(22px, 4vw, 42px);
+}
+
+.wayang-naskah .wayang-section-heading {
+  max-width: 780px;
+  margin-bottom: 28px;
+}
+
+.wayang-naskah .wayang-section-heading h2 {
+  margin-bottom: 12px;
+}
+
+.wayang-naskah .wayang-section-heading > p:last-child {
+  color: var(--text-secondary, #64748b);
+  line-height: 1.75;
+}
+
+.naskah-part {
+  margin-top: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(120, 104, 76, .2);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, .44);
+}
+
+.naskah-part summary {
+  padding: 16px 20px;
+  color: var(--text-primary, #1e293b);
+  font-weight: 700;
+  line-height: 1.5;
+  cursor: pointer;
+  list-style-position: inside;
+}
+
+.naskah-part[open] summary {
+  border-bottom: 1px solid rgba(120, 104, 76, .16);
+  background: rgba(161, 129, 78, .1);
+}
+
+.naskah-body {
+  max-height: 68vh;
+  overflow: auto;
+  padding: 18px clamp(16px, 3vw, 28px);
+  scrollbar-color: #a1814e transparent;
+}
+
+.naskah-line,
+.naskah-speaker,
+.naskah-dir,
+.naskah-sub {
+  line-height: 1.75;
+}
+
+.naskah-line {
+  margin: 0 0 12px;
+  color: var(--text-secondary, #64748b);
+}
+
+.naskah-speaker {
+  margin: 18px 0 4px;
+  color: #8a6c3a;
+  font-weight: 800;
+  letter-spacing: .025em;
+}
+
+.naskah-dir {
+  margin: 2px 0 6px;
+  color: var(--text-secondary, #64748b);
+  font-size: .92rem;
+  font-style: italic;
+}
+
+.naskah-sub {
+  margin: 18px 0 8px;
+  color: #8a6c3a;
+  font-weight: 800;
+  letter-spacing: .08em;
+}
+
+body.darkmode .naskah-part {
+  border-color: rgba(226, 232, 240, .14);
+  background: rgba(8, 12, 18, .38);
+}
+
+body.darkmode .naskah-part summary {
+  color: #f1f5f9;
+}
+
+body.darkmode .naskah-part[open] summary {
+  border-color: rgba(226, 232, 240, .12);
+  background: rgba(217, 187, 131, .1);
+}
+
+body.darkmode .naskah-speaker,
+body.darkmode .naskah-sub {
+  color: #e2c58e;
+}
+
+/* Crop photos cleanly inside the performance-element cards. */
+.wayang-parts .wayang-role-card.wayang-photo-card {
+  height: 380px;
+  min-height: 0;
+  background-image: none;
+  background-color: #1b1f24;
+}
+
+.wayang-parts .wayang-role-card.wayang-photo-card > .wayang-card-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--bg-position, center);
+}
+
+.wayang-parts .wayang-role-card.wayang-photo-card h3 {
+  margin-top: 0;
+}
+
+.wayang-parts .wayang-role-card.wayang-photo-card::before {
+  z-index: 1;
+  background: linear-gradient(0deg, rgba(0, 0, 0, .84), rgba(0, 0, 0, .08) 88%);
+}
+
+@media (max-width: 760px) {
+  .wayang-parts .wayang-role-card.wayang-photo-card {
+    height: 320px;
+  }
+}
+
+.wayang-page .wayang-content p,
+.wayang-page .wayang-content li {
+  line-height: 1.55;
+}
+
+/* ===== Warnaning wayang: kartu diperluas ===== */
+.wayang-type-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.wayang-role-card.wayang-type-card {
+  min-height: 460px;
+  padding: 30px 30px 32px;
+  background-image:
+    linear-gradient(0deg, rgba(0, 0, 0, .95) 0%, rgba(0, 0, 0, .82) 55%, rgba(0, 0, 0, .45) 100%),
+    var(--bg-img),
+    url('../img/Wayang.png');
+}
+
+.wayang-role-card.wayang-type-card h3 {
+  margin: 110px 0 6px;
+  font-family: playfair, Georgia, serif;
+  font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+}
+
+.wayang-type-meta {
+  align-self: flex-start;
+  margin-bottom: 14px;
+  padding: 4px 12px;
+  border: 1px solid rgba(217, 187, 131, .55);
+  border-radius: 999px;
+  color: #d9bb83;
+  font-size: .76rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.wayang-role-card.wayang-type-card p {
+  margin-bottom: 16px;
+  line-height: 1.75;
+}
+
+.wayang-type-facts {
+  margin: 0;
+  padding: 14px 0 0;
+  border-top: 1px solid rgba(255, 255, 255, .22);
+  list-style: none;
+}
+
+.wayang-type-facts li {
+  margin-bottom: 6px;
+  color: rgba(255, 255, 255, .9);
+  font-size: .9rem;
+  line-height: 1.6;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, .6);
+}
+
+.wayang-type-facts li:last-child {
+  margin-bottom: 0;
+}
+
+.wayang-type-facts strong {
+  color: #d9bb83;
+}
+
+@media (max-width: 760px) {
+  .wayang-type-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .wayang-role-card.wayang-type-card {
+    min-height: 420px;
+    padding: 24px 22px 26px;
+  }
+
+  .wayang-role-card.wayang-type-card h3 {
+    margin-top: 90px;
+  }
+}
+
+/* ===== Foto kartu lewat <img> (path relatif ke HTML, bukan ke CSS) ===== */
+
+.wayang-photo-card > .wayang-card-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--bg-position, center);
+}
+
+.wayang-photo-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(0deg, rgba(0, 0, 0, .52) 0%, rgba(0, 0, 0, .52) 25%, rgba(0, 0, 0, .35) 100%);
+}
+
+.wayang-type-card::before {
+  background: linear-gradient(0deg, rgba(0, 0, 0, .65) 0%, rgba(0, 0, 0, .42) 55%, rgba(0, 0, 0, .45) 100%);
+}
+
+.wayang-photo-card > *:not(.wayang-card-bg) {
+  position: relative;
+  z-index: 2;
+}
+
+/* ===== Placeholder latar kartu unsur ===== */
+.wayang-card-placeholder {
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: linear-gradient(145deg, #5a4a36, #2a2520 55%, #14171b);
+  color: rgba(227, 217, 200, .75);
+  font-size: .9rem;
+  letter-spacing: .04em;
+}
+
+.wayang-photo-card > .wayang-card-placeholder {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
